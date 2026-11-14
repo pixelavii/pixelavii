@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an SDE - Full Stack at InRain Pvt. Ltd.<br>A professional and enthusiastic programmer.<br>I love to learn and explore new technologies.<br>I love almost all the stacks of web application development.<br>I am available for any kind of job opportunity that suits my skills and interests.
+I'm a Software Engineer at InRain Pvt. Ltd.<br>A professional and enthusiastic programmer.<br>I love to learn and explore new technologies.<br>I love almost all the stacks of web application development.<br>I am available for any kind of job opportunity that suits my skills and interests.
 
 
 ## 🌐 Socials:
